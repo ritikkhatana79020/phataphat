@@ -1,0 +1,35 @@
+# Phataphat on Fly.io. One machine, one disk: live events and the database live in a single process.
+app = "phataphat"
+primary_region = "sin"   # Singapore: the closest region Fly.io is keeping in 2027 (Mumbai is not on the list)
+
+[env]
+  PROXY_IP_HEADER = "fly-client-ip"
+
+[[mounts]]
+  source = "phataphat_data"
+  destination = "/data"
+  initial_size = "1gb"
+  snapshot_retention = 14
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "stop"    # sleeps when nobody is playing
+  auto_start_machines = true
+  min_machines_running = 0
+
+  [http_service.concurrency]
+    type = "connections"
+    soft_limit = 400
+    hard_limit = 600
+
+  [[http_service.checks]]
+    method = "GET"
+    path = "/healthz"
+    interval = "30s"
+    timeout = "5s"
+    grace_period = "10s"
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "512mb"

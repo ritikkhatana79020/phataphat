@@ -1,0 +1,16 @@
+.dash{max-width:1120px;margin:0 auto;padding:20px 20px 60px;display:grid;grid-template-columns:minmax(290px,360px) 1fr;gap:28px;align-items:start}
+.dash h2{font-size:21px;margin-bottom:10px}
+.dash section+section{margin-top:28px}
+.dash .big{font-size:54px;font-weight:800;line-height:1;font-stretch:88%}
+.dash .bonus{background:var(--blue);color:#fff;border-radius:10px;padding:14px 16px 12px;margin-top:18px}
+.dash .steps{display:flex;gap:5px;margin:9px 0 7px}.dash .steps i{height:9px;flex:1;border-radius:3px;background:rgba(255,255,255,.25)}.dash .steps i.on{background:var(--lime)}
+.dash .week{display:grid;grid-template-columns:repeat(7,1fr);gap:7px;height:132px;margin-top:8px}.dash .week div{display:flex;flex-direction:column;justify-content:flex-end;text-align:center;font-size:13px}.dash .week b{display:block;background:#b7c3e8;border-radius:4px 4px 0 0;min-height:3px}.dash .week .now b{background:var(--blue)}
+.dash .job{display:grid;grid-template-columns:1fr auto;gap:2px 16px;background:var(--card);border-radius:10px;padding:13px 16px 11px;margin-bottom:8px;align-items:center}
+.dash .job.live{box-shadow:inset 0 0 0 2.5px var(--blue)}.dash .job .amt{font-size:23px;font-weight:750;text-align:right}.dash .job .btn{grid-row:1/3;grid-column:3}
+.dash .job:has(.btn){grid-template-columns:1fr auto auto}
+.dash .tag{display:inline-block;background:var(--lime);border-radius:4px;padding:.16em .45em 0;font-size:13px;font-weight:700;margin-left:6px}
+.dash .none{padding:16px;border-radius:10px;border:1.5px dashed #b4bed8;color:var(--mute)}
+.dash details{background:var(--card);border-bottom:1px solid var(--line)}.dash details:first-of-type{border-radius:10px 10px 0 0}.dash details:last-of-type{border-radius:0 0 10px 10px;border:0}
+.dash summary{display:grid;grid-template-columns:72px 1fr auto;gap:12px;padding:11px 16px 9px;cursor:pointer;list-style:none}.dash summary::-webkit-details-marker{display:none}.dash summary:hover{background:#f7f9fe}.dash summary b{font-size:18px}
+.dash .open{padding:2px 16px 14px 100px;max-width:470px}
+@media(max-width:820px){.dash{grid-template-columns:1fr;padding:14px 14px 50px}.dash .open{padding-left:16px}.dash summary{grid-template-columns:58px 1fr auto}.dash .job:has(.btn){grid-template-columns:1fr auto}.dash .job .btn{grid-row:auto;grid-column:1/-1;margin-top:6px}}

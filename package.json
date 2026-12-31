@@ -1,0 +1,19 @@
+{
+  "name": "phataphat",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test",
+    "admin": "node tools/admin.js",
+    "load": "node tools/load.js"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@fontsource-variable/anek-devanagari": "^6.0.0",
+    "three": "^0.188.0"
+  }
+}

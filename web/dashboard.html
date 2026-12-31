@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rider dashboard | Phataphat</title><link rel="icon" href="/web/icon.svg"><link rel="stylesheet" href="/web/css/base.css"><link rel="stylesheet" href="/web/css/dash.css"></head>
+<body><header class="row" style="max-width:1120px;margin:auto;padding:16px 20px 0;align-items:center"><a class="plate brand" href="/">फटाफट <small>Phataphat</small></a><a class="btn go" href="/ride">Start riding</a></header><main id="d"></main>
+<script type="module">
+import { api, live, toast } from '/web/js/api.js'; import { renderDash } from '/web/js/dash.js';
+const el = document.getElementById('d'); const load = () => api('rider').then(d => renderDash(el, d, { canAccept: true })).catch(e => toast(e.message));
+el.onclick = e => { const id = e.target.dataset.accept; if (id) { e.target.disabled = true; api(`orders/${id}/accept`, {}).then(() => toast('Accepted. Head to your ride window.')).catch(e => toast(e.message)).finally(load); } };
+load(); live({ open: load, board: load, order: load }); setInterval(load, 15000);
+</script></body></html>

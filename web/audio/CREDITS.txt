@@ -1,0 +1,43 @@
+Real recordings used in the game, all released into the public domain (Creative Commons 0) on freesound.org.
+Cut and cleaned by tools/build_sounds.py. Thank you to everyone who recorded them.
+
+z-moo01.wav by Zozzy  https://freesound.org/s/59245/
+Bus passing by.wav by Ryding  https://freesound.org/s/110130/
+crow-chatter2.aif by alienistcog  https://freesound.org/s/125928/
+Vespa Scooter PX 200 GS old exhaust wav by druki  https://freesound.org/s/158891/
+INSIDE AN AUTO RICKSHAW IN MUMBAI.mp3 by ambar das  https://freesound.org/s/203177/
+Mumbai (Bombay) Street Sounds, Traffic by dafiles  https://freesound.org/s/221639/
+mumbai ambience by dropctuned  https://freesound.org/s/240560/
+Barking - Solo 1 by unfa  https://freesound.org/s/245114/
+psittacula_krameri_20151031.WAV by jan.bockelson  https://freesound.org/s/327095/
+Indian Auto rickshaw, start leave and approach by Kriaa  https://freesound.org/s/353664/
+motorcycle real pass by slow Saravena, Colombia 2016.flac by kyles  https://freesound.org/s/405020/
+G12-16-Cows Mooing.wav by craigsmith  https://freesound.org/s/437948/
+Mumbai - Market by Lenguaverde  https://freesound.org/s/453005/
+Car Brakes sqeak screech squeal stop.wav by WavJunction.com  https://freesound.org/s/456764/
+Koel-01-44k.wav by ramblinglibrarian  https://freesound.org/s/460466/
+-39 SE 4ch DELHI ATMO street traffic horns walk hindu voices bazaar.wav by SoundEnsemble  https://freesound.org/s/516655/
+Fleamarket in India Atmosphere by nickcase  https://freesound.org/s/552692/
+India, street, traffic, horns, voices, Calcutta, 10.mp3 by TRP  https://freesound.org/s/576484/
+India, rain, med-heavy, traffic, horns, Calcutta, 10.mp3 by TRP  https://freesound.org/s/576486/
+Indian Street traffic Ambience 2.WAV by Athul_PR  https://freesound.org/s/585570/
+Ext Mumbai City Traffic Ambience.wav by seventhsamurai  https://freesound.org/s/585731/
+single bark - small to medium dog by haulaway  https://freesound.org/s/630648/
+North India Countryside Birds chirping .WAV by Audiobaaz911  https://freesound.org/s/690626/
+Street Dog Barking by Globofonia  https://freesound.org/s/698345/
+Police in traffic whistle by erosax  https://freesound.org/s/846254/
+13FMikovaA_jawa klakson.wav by 13FPanska_Mikova_Adela  https://freesound.org/s/378336/
+13FMikovaA_simson klakson.wav by 13FPanska_Mikova_Adela  https://freesound.org/s/378351/
+Cng auto rickshaw by Balaram_Mahalder  https://freesound.org/s/723808/
+3Wheeler Starts by azdipu  https://freesound.org/s/339682/
+Indian Wedding Dhols by rsn267  https://freesound.org/s/418780/
+Dhol_Tasha_Maharashtra_Urban_2 by prospekt42  https://freesound.org/s/712286/
+Dhol playing in street - Singing Indian folk song about Holi festival by deep_  https://freesound.org/s/728135/
+Bells at a Hindu temple 3 by barryshamir  https://freesound.org/s/876449/
+New Year Fireworks In The Distance With Shouts And Urban Echo by Matteo_Fusi  https://freesound.org/s/843937/
+crowd ext medium excited like parade Indian municipal election [...].flac by kyles  https://freesound.org/s/451354/
+Field recording jackhammer by Garuda1982  https://freesound.org/s/427757/
+Asphalt roller packing machine 80 horse moving forward and backward with beep.wav by AGFX  https://freesound.org/s/378103/
+Pigeon, Flies Away, Flapping Wings by Kinoton  https://freesound.org/s/689998/
+House sparrows by freemaster2  https://freesound.org/s/670176/
+kids playing on the street.mp3 by trashbagins  https://freesound.org/s/530367/
